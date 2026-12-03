@@ -16,6 +16,41 @@ namespace WebApplication1.Controllers
             return View();
         }
 
+        public IActionResult Leonard()
+        {
+            var leonardBiodata = new Biodata
+            {
+                    LastName = "Futol",
+                    FirstName = "Leonard",
+                    MiddleName = "Fungo",
+                    University = "PUP - Sta. Mesa",
+                    StudentNumber = "2024-01101-MN-0",
+                    Degree = "BS Computer Science",
+                    BirthDate = "04-14-2006",
+                    Age = "20",
+                    Sex = 'M',
+                    Street = "15 Ruben Jr. St., Richland 1 Subd.",
+                    Barangay = "Brgy. Sauyo",
+                    City = "Quezon City",
+                    Province = "Metro Manila",
+                    Region = "NCR",
+                    ZipCode = "1116",
+                    ContactNumber = "+639944308226",
+                    EmailAddress = "leonard.futol.14@gmail.com",
+                    CivilStatus = "Single",
+                    Nationality = "Filipino",
+                    Religion = "Catholic",
+                    Height = "170cm",
+                    Weight = "65kg",
+                    BloodType = "N/A",
+                    HairColor = "Black",
+                    EyeColor = "Brown",
+                    FavoriteColor = "Blue",
+            };
+
+            return View(leonardBiodata);
+        }
+
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
         public IActionResult Error()
         {
